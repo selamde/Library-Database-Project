@@ -26,3 +26,4 @@ C:\development\Fullstackcourse\dotNet\LibraryManagement\BookStore.Api\obj\Debug\
 C:\development\Fullstackcourse\dotNet\LibraryManagement\BookStore.Api\obj\Debug\net10.0\BookStore.Api.pdb
 C:\development\Fullstackcourse\dotNet\LibraryManagement\BookStore.Api\obj\Debug\net10.0\BookStore.Api.genruntimeconfig.cache
 C:\development\Fullstackcourse\dotNet\LibraryManagement\BookStore.Api\obj\Debug\net10.0\ref\BookStore.Api.dll
+C:\development\Fullstackcourse\dotNet\LibraryManagement\BookStore.Api\obj\Debug\net10.0\BookStore.Api.sourcelink.json
