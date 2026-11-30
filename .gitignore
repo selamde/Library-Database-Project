@@ -1,0 +1,8 @@
+# Editors & IDEs
+.vscode/
+
+
+# Environment Variables & Secrets
+.env
+.env.local
+.env.*.local
