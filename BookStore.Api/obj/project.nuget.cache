@@ -1,8 +1,12 @@
 {
   "version": 2,
-  "dgSpecHash": "J+1qBGwzoe8=",
+  "dgSpecHash": "dljkKG7JcEo=",
   "success": true,
   "projectFilePath": "C:\\development\\Fullstackcourse\\dotNet\\LibraryManagement\\BookStore.Api\\BookStore.Api.csproj",
-  "expectedPackageFiles": [],
+  "expectedPackageFiles": [
+    "C:\\Users\\Nebyou\\.nuget\\packages\\microsoft.entityframeworkcore\\10.0.0\\microsoft.entityframeworkcore.10.0.0.nupkg.sha512",
+    "C:\\Users\\Nebyou\\.nuget\\packages\\microsoft.entityframeworkcore.abstractions\\10.0.0\\microsoft.entityframeworkcore.abstractions.10.0.0.nupkg.sha512",
+    "C:\\Users\\Nebyou\\.nuget\\packages\\microsoft.entityframeworkcore.analyzers\\10.0.0\\microsoft.entityframeworkcore.analyzers.10.0.0.nupkg.sha512"
+  ],
   "logs": []
 }

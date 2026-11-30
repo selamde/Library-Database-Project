@@ -2,7 +2,7 @@ using System;
 
 namespace BookStore.Api.Models;
 
-public class Categoryies
+public class Categories
 {
 
 public int Id {get; set;}
