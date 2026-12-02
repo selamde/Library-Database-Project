@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\development\\Fullstackcourse\\dotNet\\LibraryManagement\\BookStore.Api\\BookStore.Api.csproj": {}
+    "C:\\development\\Fullstackcourse\\dotNet\\LibraryManagement\\Bookstore.Api\\BookStore.Api.csproj": {}
   },
   "projects": {
-    "C:\\development\\Fullstackcourse\\dotNet\\LibraryManagement\\BookStore.Api\\BookStore.Api.csproj": {
+    "C:\\development\\Fullstackcourse\\dotNet\\LibraryManagement\\Bookstore.Api\\BookStore.Api.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\development\\Fullstackcourse\\dotNet\\LibraryManagement\\BookStore.Api\\BookStore.Api.csproj",
+        "projectUniqueName": "C:\\development\\Fullstackcourse\\dotNet\\LibraryManagement\\Bookstore.Api\\BookStore.Api.csproj",
         "projectName": "BookStore.Api",
-        "projectPath": "C:\\development\\Fullstackcourse\\dotNet\\LibraryManagement\\BookStore.Api\\BookStore.Api.csproj",
+        "projectPath": "C:\\development\\Fullstackcourse\\dotNet\\LibraryManagement\\Bookstore.Api\\BookStore.Api.csproj",
         "packagesPath": "C:\\Users\\Nebyou\\.nuget\\packages\\",
-        "outputPath": "C:\\development\\Fullstackcourse\\dotNet\\LibraryManagement\\BookStore.Api\\obj\\",
+        "outputPath": "C:\\development\\Fullstackcourse\\dotNet\\LibraryManagement\\Bookstore.Api\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
