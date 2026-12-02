@@ -21,8 +21,8 @@ PUT http://localhost:5097/books/1
 Content-Type: application/json
 
 {
-    "AuthorId": "1",
-    "CategoryId": "2",
+    "AuthorId": "2",
+    "CategoryId": "1",
     "Title": "The Power",
     "ISBN": "978-0-306-40615-7",
     "PublishedYear": "2010-01-01"
