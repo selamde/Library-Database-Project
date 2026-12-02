@@ -12,4 +12,6 @@ public class Books
  public required string Title {get; set;}
 
  public required string ISBN {get; set;} 
+
+ public DateOnly PublishedDate {get; set;}
 }

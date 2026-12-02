@@ -6,5 +6,5 @@ public record BookDto(
     string CategoryId,
     string Title,
     string ISBN,
-    DateOnly PUblishedDate
+    DateOnly PublishedDate
 );

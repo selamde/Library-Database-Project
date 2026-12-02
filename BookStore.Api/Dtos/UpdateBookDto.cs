@@ -8,5 +8,5 @@ public record UpdateBookDto(
  [Required] string CategoryId,   
  [Required] [StringLength(100)] string Title,
  [Required] [StringLength(20)] string ISBN,
- DateOnly PublishedYear
+ DateOnly PublishedDate
 );
